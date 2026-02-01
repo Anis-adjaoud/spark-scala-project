@@ -1,1 +1,0 @@
-# micro service pour l'utilisation du model
