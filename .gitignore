@@ -267,5 +267,7 @@ $RECYCLE.BIN/
 
 data/model_input/train_ready_parquet/*.parquet
 data/model_input/test_ready_parquet/*.parquet
+data/model_input/train_ready_parquet_v2/*.parquet
+data/model_input/test_ready_parquet_v2/*.parquet
 
 python/models/*.h5
