@@ -264,10 +264,28 @@ $RECYCLE.BIN/
 .env
 .env.*
 
-
+data/model_input/train_ready_parquet
+data/model_input/test_ready_parquet
 data/model_input/train_ready_parquet/*.parquet
 data/model_input/test_ready_parquet/*.parquet
+data/model_input/train_ready_parquet_v1
+data/model_input/test_ready_parquet_v1
+data/model_input/train_ready_parquet_v1/*.parquet
+data/model_input/test_ready_parquet_v1/*.parquet
+data/model_input/train_ready_parquet_v2
+data/model_input/test_ready_parquet_v2
 data/model_input/train_ready_parquet_v2/*.parquet
 data/model_input/test_ready_parquet_v2/*.parquet
+data/model_input/train_ready_parquet_v3
+data/model_input/test_ready_parquet_v3
+data/model_input/train_ready_parquet_v3/*.parquet
+data/model_input/test_ready_parquet_v3/*.parquet
+data/model_input/prediction_ready_parquet
+data/model_input/prediction_ready_parquet/*.parquet
+data/model_input/predictions_parquet
+data/model_input/predictions_parquet/*.parquet
+data/model_input/train_hist_stats_features_parquet
 
 python/models/*.h5
+python/models/*.onnx
+python/models/intel_model_cnn_savedmodel/

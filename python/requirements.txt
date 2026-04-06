@@ -1,0 +1,12 @@
+streamlit>=1.30.0
+pandas>=2.0.0
+pyarrow>=14.0.0
+plotly>=5.18.0
+scikit-learn>=1.3.0
+Pillow>=10.0.0
+numpy>=1.24.0
+tensorflow
+
+# Pour la conversion du modèle (convert_model.py uniquement)
+tf2onnx>=1.16.0
+onnx>=1.15.0
